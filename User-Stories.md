@@ -25,14 +25,14 @@
 25. Som en beställare vill jag kunna visualisera en produkts försäljningshistorik så att jag kan utvärdera mina produkter och min försäljning.
 26. Som en slutanvändare  vill jag att mina preferenser (storlekar etc. - vet ej typ av shop?) ska sparas och användas vid filtrering så att jag slipper göra om samma val om och om igen.
 27. Som beställare vill jag att min slutanvändare ska kunna skriva recensioner om produkterna för att underlätta för potentiella framtida användare
-28. Som en beställare vill jag att mina slutanvändare enkelt ska se produkter och produktinfo för att kunna köpa mina produkter
-29. Som en beställare vill jag kunna sortera produkter för att öka min merförsäljning.
-30. Som slutanvändare vill jag kunna visa alla produkter
-31. Som slutanvändare vill jag kunna lägga/ta bort en produkt i varukorgen
-32. Som en slutanvändare vill jag enkelt kunna navigera på hemsidan för att enkelt hitta det jag behöver.
-33. Som slutanvändare vill jag se nyheter så att jag inte riskerar att missa nya spännande produkter
-34. Som slutanvändare vill jag se att jag har varor i varukorgen så att jag kommer ihåg att jag har sparade varor i varukorgen som ligger kvar sen senaste besöket.
-35. Som slutanvändare vill jag kunna få anpassade rekommendationer
+28. Som en beställare vill jag att mina slutanvändare enkelt ska se produkter och produktinfo för att kunna köpa mina produkter **(SPRINT 1)**
+29. Som en beställare vill jag kunna sortera produkter för att öka min merförsäljning. **(SPRINT 1)**
+30. Som slutanvändare vill jag kunna visa alla produkter **(SPRINT 1)**
+31. Som slutanvändare vill jag kunna lägga/ta bort en produkt i varukorgen **(SPRINT 1)**
+32. Som en slutanvändare vill jag enkelt kunna navigera på hemsidan för att enkelt hitta det jag behöver. **(SPRINT 1)**
+33. Som slutanvändare vill jag se nyheter så att jag inte riskerar att missa nya spännande produkter **(SPRINT 1)**
+34. Som slutanvändare vill jag se att jag har varor i varukorgen så att jag kommer ihåg att jag har sparade varor i varukorgen som ligger kvar sen senaste besöket. **(SPRINT 1)**
+35. Som slutanvändare vill jag kunna få anpassade rekommendationer **(SPRINT 1)**
 36. Som en beställare vill jag ha färdiga produktmallar så jag fyller i all information om en ny vara
 37. Som beställare vill jag kunna skapa nya produktmallar
 38. Som slutanvändare vill jag kunna sortera produkter så att jag enklare kan hitta det jag söker.
